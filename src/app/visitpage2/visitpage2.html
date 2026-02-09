@@ -71,44 +71,45 @@
         <span class="info-icon">i</span>
       </div>
       
-      <div class="service-item" (click)="toggleOtherServices()">
-        <span>Other Citizen Charter Service #4-14</span>
-        <span class="dropdown-arrow">{{ showOtherServices ? '⌃' : '⌄' }}</span>
-        <span class="info-icon">i</span>
-      </div>
+      <!-- Main service item #4-14 with toggle -->
+<div class="service-item" (click)="toggleOtherServices()">
+  <span>Other Citizen Charter Service #4-14</span>
+  <span class="dropdown-arrow">{{ showOtherServices ? '∧' : '∨' }}</span>
+  <span class="info-icon">i</span>
+</div>
 
-      <div class="additional-services">
-        <div class="service-item sub-service">
-          <span>Citizen Charter Service #5-7 : Maritime Service</span>
-          <span class="dropdown-arrow">⌄</span>
-          <span class="info-icon">i</span>
-        </div>
-        
-        <div class="service-item sub-service">
-          <span>Citizen Charter Service #8 : Public Telecom Entities</span>
-          <span class="dropdown-arrow">⌄</span>
-          <span class="info-icon">i</span>
-        </div>
-        
-        <div class="service-item sub-service">
-          <span>Citizen Charter Service #9-12 : Government or Private RSL</span>
-          <span class="dropdown-arrow">⌄</span>
-          <span class="info-icon">i</span>
-        </div>
-        
-        <div class="service-item sub-service">
-          <span>Citizen Charter Service #13 : Temporary Permit to Demonstrate and Propagate for RSL</span>
-          <span class="dropdown-arrow">⌄</span>
-          <span class="info-icon">i</span>
-        </div>
-        
-        <div class="service-item sub-service">
-          <span>Citizen Charter Service #14 : Radio Communication Equipment</span>
-          <span class="dropdown-arrow">⌄</span>
-          <span class="info-icon">i</span>
-        </div>
-      </div>
-    </div>
+<!-- Wrap all sub-services (5-14) in a div with *ngIf -->
+<div *ngIf="showOtherServices">
+  <div class="service-item">
+    <span>Citizen Charter Service #5-7 : Maritime Service</span>
+    <span class="dropdown-arrow">∨</span>
+    <span class="info-icon">i</span>
+  </div>
+
+  <div class="service-item">
+    <span>Citizen Charter Service #8 : Public Telecom Entities</span>
+    <span class="dropdown-arrow">∨</span>
+    <span class="info-icon">i</span>
+  </div>
+
+  <div class="service-item">
+    <span>Citizen Charter Service #9-12 : Government or Private RSL</span>
+    <span class="dropdown-arrow">∨</span>
+    <span class="info-icon">i</span>
+  </div>
+
+  <div class="service-item">
+    <span>Citizen Charter Service #13 : Temporary Permit to Demonstrate and Propagate for RSL</span>
+    <span class="dropdown-arrow">∨</span>
+    <span class="info-icon">i</span>
+  </div>
+
+  <div class="service-item">
+    <span>Citizen Charter Service #14 : Radio Communication Equipment</span>
+    <span class="dropdown-arrow">∨</span>
+    <span class="info-icon">i</span>
+  </div>
+</div>
 
     <h3>Choose the service you require</h3>
     
